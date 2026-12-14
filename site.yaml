@@ -1,0 +1,391 @@
+# =====================================================================
+#  SITE CONTENT
+#  Everything on the website comes from this file. Save it and the page
+#  updates. Text in {braces} is filled in from "company" below, so
+#  changing the phone number once changes it everywhere.
+#
+#  If a line of text contains a colon followed by a space, wrap the
+#  whole line in "quotes".
+# =====================================================================
+
+# ---------------------------------------------------------------------
+#  COMPANY DETAILS
+#  To show a street address, add a line such as
+#    street: 123 Main Street
+# ---------------------------------------------------------------------
+company:
+  name: Turner Automotive Electronics Repair
+  logoTop: Turner
+  logoBottom: Automotive Electronics Repair
+  phone: 770-383-0249
+  email: antonio@turnertechsolutions.com
+  cityStateZip: Alpharetta, Ga 30004
+  hours:
+    - { days: Monday to Friday, time: 8 am to 9 pm }
+    - { days: Saturday, time: 9 am to 9 pm }
+    - { days: Sunday, time: 10am to 4pm }
+  area: Alpharetta
+  radius: 40 miles
+  turnaround: 1 to 3 business days
+  warranty: 12 month
+
+# ---------------------------------------------------------------------
+#  PRICING
+#  Leave a price blank and that row does not appear on the site.
+#  A plain number gets a dollar sign, so 120 shows as $120.
+#  Text is shown as written, for example  price: From $250
+#  Rename, add or remove rows as you like.
+# ---------------------------------------------------------------------
+pricing:
+  diagnostics:
+    - label: First hour
+      price: 120
+    - label: Each hour after that
+      price: 75
+  repair:
+    - label: ECU repair
+      price:
+    - label: BMW FRM repair
+      price:
+    - label: Instrument cluster repair
+      price:
+  cloning:
+    - label: ECU or EEPROM cloning
+      price:
+  keys:
+    - label: Spare key or fob
+      price:
+    - label: All keys lost
+      price:
+    - label: Immobilizer repair
+      price:
+    - label: Module matching
+      price:
+  coding:
+    - label: First option
+      price:
+    - label: Each extra option
+      price:
+  tuning:
+    - label: Performance tune
+      price:
+    - label: DTC delete
+      price:
+
+seo:
+  title: ECU Repair, EEPROM Cloning and Key Programming | {name}
+  description: ECU repair and cloning, BMW FRM and instrument cluster repair, key programming, options coding and mobile diagnostics in {area}. Call {phone}.
+
+# Order and labels of the links in the top bar. Each "to" is a section id.
+nav:
+  - { label: Repair, to: repair }
+  - { label: Cloning, to: cloning }
+  - { label: Diagnostics, to: diagnostics }
+  - { label: Keys, to: keys }
+  - { label: Coding, to: coding }
+  - { label: Tuning, to: tuning }
+  - { label: Contact, to: contact }
+
+# ---------------------------------------------------------------------
+#  TOP OF PAGE
+# ---------------------------------------------------------------------
+hero:
+  title: Repair the ECU you already have.
+  text: >-
+    A replacement control module is expensive, often on back order, and usually
+    has to be programmed to the car. We repair the original at component level,
+    or clone its data to a matching unit that is ready to plug in.
+  button: Tell us what it's doing
+  callLabel: Call or text
+  drawing:
+    eeprom: EEPROM
+    processor: Processor
+    drivers: Output drivers
+    connector: Harness connector
+
+# ---------------------------------------------------------------------
+#  ECU REPAIR
+# ---------------------------------------------------------------------
+repair:
+  title: ECUs and modules we repair
+  text: >-
+    Most control modules fail in a predictable way: a cracked solder joint, a
+    burned driver, water on the board or corrupted memory. These are the common
+    ones. If yours is not listed, send us the part number and we will tell you
+    whether it can be repaired.
+  searchLabel: Search by vehicle, module or symptom
+  showAll: Show the full list
+  showLess: Show fewer
+  empty: Nothing on this list matches. That does not mean we can't fix it. Call or text {phone} with the part number.
+  columns: [Module, Found in, What goes wrong, What we do]
+  # "type" makes the filter buttons. Add a row by copying one.
+  modules:
+    - type: Body
+      name: BMW FRM3 footwell module
+      vehicles: BMW 1, 3, X1, X5 and X6 series, 2007 to 2013. Mini, 2007 to 2015.
+      fault: Lights, windows and mirrors stop working after a battery change or jump start
+      service: Memory repair with original coding kept
+    - type: Engine
+      name: BMW MSD80 and MSD81
+      vehicles: BMW 135i, 335i and 535i with the N54 engine
+      fault: Injector driver failure, dead cylinders, misfire codes
+      service: Driver repair or clone
+    - type: Security
+      name: BMW CAS3 and CAS3+
+      vehicles: BMW E60, E70, E90 and related models
+      fault: Key not recognized, no crank, corrupted data
+      service: Data repair, key and DME matching
+    - type: Body
+      name: Chrysler TIPM
+      vehicles: Ram, Wrangler, Grand Cherokee, Durango and Grand Caravan, 2007 to 2014
+      fault: Fuel pump runs all the time or not at all, random electrical faults
+      service: Relay and board repair
+    - type: Engine
+      name: Chrysler GPEC2 and GPEC2A
+      vehicles: Chrysler, Dodge, Jeep and Ram gas engines, 2011 and newer
+      fault: Water damage, burned coil or injector drivers
+      service: Clone to a matching unit
+    - type: Engine
+      name: Cummins CM848 and CM849
+      vehicles: Ram 2500 and 3500 with the 5.9L diesel, 2003 to 2007
+      fault: No start, injector circuit codes
+      service: Component repair or clone
+    - type: Engine
+      name: Ford 6.0L FICM
+      vehicles: F-250, F-350, Excursion and E-Series diesels, 2003 to 2007
+      fault: Hard cold start, low injector voltage, rough running
+      service: Power supply rebuild
+    - type: Engine
+      name: Bosch ME7
+      vehicles: Audi and Volkswagen 1.8T, 2.7T and V6 models, 2000 to 2006
+      fault: Water in the ECU box from blocked cowl drains
+      service: Board repair or clone with immobilizer data
+    - type: Transmission
+      name: Mercedes 722.9 conductor plate
+      vehicles: Mercedes models with the 7G-Tronic transmission
+      fault: Speed sensor codes, stuck in one gear
+      service: Data transfer to a replacement unit
+    - type: Security
+      name: Mercedes ESL and EIS
+      vehicles: C-Class W204 and related models, 2008 to 2014
+      fault: Steering lock motor fails, key turns but nothing happens
+      service: Lock repair or emulator, matched to the car
+    - type: Cluster
+      name: GM truck and SUV cluster
+      vehicles: Silverado, Sierra, Tahoe, Yukon and Escalade, 2003 to 2006
+      fault: Gauges stick, read wrong or drop to zero
+      service: New stepper motors and backlights
+    - type: Cluster
+      name: BMW E38, E39 and X5 cluster
+      vehicles: 5 Series, 7 Series and X5, 1997 to 2006
+      fault: Missing pixels in the display
+      service: Display cable replacement
+    - type: Cluster
+      name: Audi and VW cluster
+      vehicles: Audi A4, A6 and TT, Volkswagen Passat and Golf, 1999 to 2006
+      fault: Faded center display, dead gauges
+      service: Display replacement, gauge repair
+    - type: Brakes
+      name: Bosch 5.7 ABS module
+      vehicles: Audi, BMW, Porsche, Volkswagen and others, 1999 to 2006
+      fault: ABS and traction lights on, scan tool can't connect
+      service: Internal connection rebuild
+  articles:
+    - title: BMW FRM with no lights or windows
+      text:
+        - >-
+          The footwell module runs the exterior lights, windows and mirrors. When
+          the battery voltage drops during a swap or a jump start, the FRM3 can
+          corrupt its own memory and shut all of it down.
+        - >-
+          The hardware is normally fine. We repair the memory and write your
+          original vehicle data back, so the module returns to the car without
+          dealer coding.
+    - title: Instrument clusters
+      text:
+        - >-
+          Sticking needles, missing pixels, dead backlights and clusters that
+          reset while driving are all bench repairs. We fix your original unit,
+          so the mileage and immobilizer data stay with the car.
+        - >-
+          If the cluster is beyond repair, we can move its data to a replacement.
+          Mileage is always carried over exactly as it was stored.
+
+# ---------------------------------------------------------------------
+#  EEPROM CLONING
+# ---------------------------------------------------------------------
+cloning:
+  title: Cloning makes the replacement behave like the original
+  text:
+    - >-
+      A used module out of another car still thinks it is in that car. Plug it in
+      and you get a no start, a security light or a page of coding faults.
+    - >-
+      The information that ties a module to your vehicle sits in a small memory
+      chip called an EEPROM, and in the processor's own flash. We read both from
+      your original and write them to the replacement.
+  pointsTitle: Before you buy a used module
+  points:
+    - Match the hardware part number on the label, not only the vehicle.
+    - Keep the original, even if it is dead. We can often still read the memory.
+    - Send us photos of both labels and we will confirm they match first.
+  chip:
+    caption: Simplified example of engine module memory. Sample values, not from a real vehicle.
+    before: Used module
+    after: After cloning
+    beforeNote: Still carries the other car's identity
+    afterNote: Matches your original, ready to plug in
+    donorVin: 1M8GDM9AXKP042788
+    vin: 1HGCM82633A004352
+    labels:
+      vin: VIN
+      immo: Immobilizer secret
+      coding: Vehicle options
+      adapt: Learned values
+
+# ---------------------------------------------------------------------
+#  MOBILE DIAGNOSTICS
+# ---------------------------------------------------------------------
+diagnostics:
+  title: Mobile diagnostics, at your driveway or your shop
+  text:
+    - >-
+      We come out with factory level scan tools, an oscilloscope and wiring
+      diagrams, then test the circuit before anyone orders a part. You get a
+      straight answer on what failed and what it costs to put right.
+    - >-
+      Independent shops use us for the electrical jobs that eat up a bay: no
+      communication faults, battery drains, module programming and cars that have
+      already had parts thrown at them.
+  listTitle: Good reasons to call us out
+  list:
+    - Cranks but won't start, or won't crank at all
+    - Scan tool can't talk to one or more modules
+    - Battery goes flat overnight
+    - Warning lights that return after a repair
+    - New module fitted and it needs programming
+  area: We cover {area} and roughly {radius} around it.
+  port:
+    caption: The diagnostic port under your dash. These are the first pins we check when a car won't communicate.
+    battery: Battery +
+    ground: Grounds
+    canHigh: CAN high
+    canLow: CAN low
+
+# ---------------------------------------------------------------------
+#  IMMOBILIZER AND KEYS
+# ---------------------------------------------------------------------
+keys:
+  title: Immobilizer and key programming
+  text: >-
+    Modern keys are matched to the car electronically, and so are the modules
+    that listen for them. We handle both sides. Bring photo ID and proof of
+    ownership for any key work.
+  jobs:
+    - title: Spare keys and fobs
+      text: Added to the car and tested while your existing key keeps working.
+    - title: All keys lost
+      text: New keys made from the immobilizer data, without replacing the modules.
+    - title: Immobilizer faults
+      text: Security light on, starts then stalls, or key not detected.
+    - title: Module matching
+      text: Engine, transmission and immobilizer units synchronized after one is replaced.
+
+# ---------------------------------------------------------------------
+#  OPTIONS CODING
+# ---------------------------------------------------------------------
+coding:
+  title: Turn on what the factory left off
+  text: >-
+    Manufacturers build one set of hardware and switch features on or off by trim
+    level and market. If your car has the parts, we can usually enable the
+    option. Availability depends on the model, year and software version, so
+    send us your VIN and we will check first.
+  hint: Pick what you want and we will add it to your message.
+  askOne: Ask about 1 option
+  askMany: Ask about {count} options
+  brands:
+    - name: BMW
+      note: E, F and G series
+      options:
+        - Mirrors that fold when you lock the car
+        - Windows and sunroof closed from the key fob
+        - Digital speed readout in the cluster
+        - Auto start-stop that stays off
+        - Daytime running light behavior
+        - Cornering function for the fog lights
+    - name: Chrysler, Dodge, Jeep and Ram
+      note: Most 2008 and newer
+      options:
+        - Performance Pages on supported radios
+        - Tire size and axle ratio correction
+        - Fog lights that stay on with high beams
+        - Daytime running light setup
+        - Remote start on equipped vehicles
+        - Factory camera and trailer brake retrofits
+    - name: Alfa Romeo
+      note: Giulia and Stelvio
+      options:
+        - Race mode on the DNA selector
+        - Auto start-stop that stays off
+        - Daytime running light setup
+        - Battery and module replacement setup
+        - Proxi alignment after a module swap
+
+# ---------------------------------------------------------------------
+#  TUNING
+# ---------------------------------------------------------------------
+tuning:
+  title: Tuning and DTC deletes
+  items:
+    - title: Performance tuning
+      text: >-
+        Calibrations matched to your engine, fuel and modifications. We save your
+        original file before we write anything, so the car can always go back to
+        stock.
+    - title: DTC deletes
+      text: >-
+        Removal of individual trouble codes that no longer apply, such as those
+        left by an engine swap, a standalone conversion or hardware that is no
+        longer fitted. We will not use it to hide a fault that needs repair.
+  notice: >-
+    Changes that affect emissions equipment are offered only for competition and
+    off-road vehicles that are not driven on public roads.
+
+# ---------------------------------------------------------------------
+#  CONTACT
+# ---------------------------------------------------------------------
+contact:
+  title: Tell us what it's doing
+  text: >-
+    Year, make, model and the symptoms are enough to start. If the module is
+    already out of the car, include the part number from its label.
+  form:
+    name: Your name
+    phone: Phone number
+    vehicle: Year, make and model
+    service: What do you need?
+    services:
+      - ECU repair or cloning
+      - BMW FRM repair
+      - Instrument cluster repair
+      - Mobile diagnostics
+      - Keys or immobilizer
+      - Options coding
+      - Tuning or DTC delete
+      - Not sure
+    message: What is the car doing?
+    options: Options you picked
+    remove: Remove
+    button: Write the email
+    note: This opens your email app with everything filled in. You press send.
+  shippingTitle: Mailing in a module
+  shipping:
+    - Contact us first so we can confirm the module is repairable.
+    - Wrap it in an anti-static bag or plain paper, then pad the box well.
+    - Include your name, phone number, VIN and a short note on the fault.
+    - Typical bench time is {turnaround} once it arrives.
+    - Repairs carry a {warranty} warranty.
+
+footer:
+  note: Vehicle and brand names are used only to describe the vehicles we work on. We are not affiliated with any manufacturer.

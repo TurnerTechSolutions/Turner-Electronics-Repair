@@ -1,0 +1,20 @@
+{
+  "name": "turner-automotive-electronics-repair",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/host-grotesk": "^5.3.1",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^8.4.2",
+    "yaml": "^2.9.1"
+  }
+}

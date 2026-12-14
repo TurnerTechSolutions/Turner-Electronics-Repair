@@ -1,0 +1,23 @@
+/* Site colors.
+   page/ink    main background and text
+   tint        secondary background band
+   field       large areas of brand color (hero, keys, contact)
+   spot        buttons and highlights on the field color
+   pcb         circuit board in the drawing */
+
+:root {
+  color-scheme: dark;
+  --page: #161719;
+  --ink: #f1f1ee;
+  --ink-soft: #b9bab7;
+  --rule: #3b3d40;
+  --tint: #202224;
+  --field: #a5161d;
+  --field-ink: #ffffff;
+  --field-soft: #fbd9d7;
+  --field-rule: #d0656a;
+  --spot: #ffffff;
+  --spot-ink: #1c1d1f;
+  --pcb: #1c1d1f;
+  --pcb-line: #4d5053;
+}
